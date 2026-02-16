@@ -86,6 +86,42 @@
     }
 }
 
+.contact-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.contact-right img {
+    width: 90%;
+    max-width: 450px;
+    animation: slideInRight 1.5s ease forwards;
+    opacity: 0;
+    transform: translateX(80px);
+}
+
+@keyframes slideInRight {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 992px) {
+    .contact-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-left p {
+        margin: 0 auto 25px;
+    }
+
+    .contact-right img {
+        margin-top: 30px;
+    }
+}
+
 @media (max-width: 600px) {
     .service-grid {
         grid-template-columns: 1fr;

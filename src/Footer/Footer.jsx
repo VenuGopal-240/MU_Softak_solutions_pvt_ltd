@@ -52,8 +52,8 @@ const Footer = () => {
         </div>
 
         <div className="footer-column">
-          <h3>Contact Us</h3>
-          <span style={{ color: "#da9e46" }}> <h4>Address</h4></span>
+          <h3 style={{textDecoration:"underLine"}}>Contact Us:</h3>
+          <span style={{ color: "#da9e46" }}> <h4>Our Branches</h4></span>
           <p>
             <span style={{ color: "#da9e46" }}>  Madhapur:</span>
             Plot No: 305, swamy Ayyappa Nilayam, Ayyappa Society, Madhapur, Hyderabad <br /><br />
@@ -62,7 +62,7 @@ const Footer = () => {
             2 Floor, Uptown Cyberabad Building, 100 ft Road, Madhapur, Hyderabad.
           </p>
           {/* <p><LocationPinIcon className="icon"/></p> */}
-          <p><PhoneIcon className="icon" /> +91 8745258969</p>
+          <p><PhoneIcon className="icon" /> 040276126</p>
           <p><EmailIcon className="icon" /> hrmanager@musoftware.co.in</p>
 
           <div className="social-icons">

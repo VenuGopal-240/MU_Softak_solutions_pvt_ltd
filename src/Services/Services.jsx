@@ -24,6 +24,24 @@ const Services = () => {
           </div>
         ))}
       </div>
+
+      <section className="contact-hero" style={{ backgroundColor: "white" }}>
+        <div className="contact-left">
+          <h3>Check this out!</h3>
+          <h1>Technics We Use</h1>
+          <p>
+            Our team will use the methods which ever is appropriate for the customer requirement.
+          </p>
+
+
+
+          <button className="submit-btn">Discover More </button>
+        </div>
+
+        <div className="contact-right">
+          <img src="./pro.png" alt="Coding" />
+        </div>
+      </section>
     </section>
   );
 };

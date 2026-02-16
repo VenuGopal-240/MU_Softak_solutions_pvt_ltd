@@ -10,7 +10,9 @@ function Home() {
     return (
         <div className="home">
 
-            <section className="hero">
+            <section className="hero" style={{
+                backgroundImage: `url("https://static.vecteezy.com/system/resources/thumbnails/001/984/884/small_2x/abstract-futuristic-technology-digital-lines-in-dark-blue-color-background-free-vector.jpg")`
+            }}>
                 <h1>Building Smart Software Solutions</h1>
                 <p>
                     We help businesses grow with scalable, secure, and innovative IT
@@ -60,7 +62,7 @@ function Home() {
                 </p>
             </section>
 
-         
+
 
             <section className="why-us">
                 <h2>Why Choose Us</h2>

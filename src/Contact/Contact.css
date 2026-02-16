@@ -1,4 +1,4 @@
-.contact-page {
+/* .contact-page {
   min-height: 100vh;
   background: #f4f6f9;
   display: flex;
@@ -13,13 +13,25 @@
   color: #222;
 }
 
+.hovers {
+  cursor: pointer;
+  transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+   text-decoration: underline;
+}
+
+.hovers:hover {
+  transform: scale(1.12);
+  color: #da9e46;
+ 
+}
+
 .contact-form {
   background: white;
   padding: 40px;
   border-radius: 12px;
   width: 100%;
   max-width: 500px;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
   display: flex;
   flex-direction: column;
   gap: 15px;
@@ -59,5 +71,108 @@
 @media (max-width: 600px) {
   .contact-form {
     padding: 25px;
+  }
+} */
+
+.contact-section {
+  padding: 80px 10%;
+  background: #f3f6f9;
+}
+
+.contact-heading {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 60px;
+  color: #0b2e2e;
+}
+
+/* Container Layout */
+.contact-container {
+  display: flex;
+  gap: 40px;
+}
+
+/* LEFT SIDE */
+.contact-form {
+  flex: 1;
+  background: #dff2ef;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.contact-form h2 {
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 6px;
+  background: #eee;
+}
+
+.contact-form button {
+  background: #00c2a8;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  transform: translateY(-3px);
+}
+
+/* RIGHT SIDE */
+.contact-info {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+
+  /* Animation */
+  opacity: 0;
+  transform: translateX(80px);
+  animation: slideRight 1.2s ease forwards;
+}
+
+@keyframes slideRight {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.info-card {
+  background: #dff2ef;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.info-card:hover {
+  transform: translateY(-6px);
+}
+
+.info-icon {
+  font-size: 40px !important;
+  color: #0f172a;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 992px) {
+  .contact-container {
+    flex-direction: column;
+  }
+
+  .contact-info {
+    grid-template-columns: 1fr;
+    margin-top: 30px;
   }
 }

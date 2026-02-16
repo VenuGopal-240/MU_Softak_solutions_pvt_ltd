@@ -5,7 +5,7 @@ const About = () => {
     return (
         <div className="about-page">
 
-            {/* Hero Section */}
+
             <section className="about-hero">
                 <div className="about-hero-content">
                     <h1>About Our Company</h1>
@@ -16,7 +16,6 @@ const About = () => {
                 </div>
             </section>
 
-            {/* About Content Section */}
             <section className="about-content">
                 <div className="about-text">
                     <h2>Who We Are</h2>
@@ -48,7 +47,6 @@ const About = () => {
                 </div>
             </section>
 
-            {/* Values Section */}
             <section className="about-values">
                 <h2>Our Core Values</h2>
 
@@ -59,6 +57,27 @@ const About = () => {
                     <div className="value-card">Quality & Excellence</div>
                 </div>
             </section>
+
+            <section className="contact-hero">
+                <div className="contact-left">
+                    <h4>Send Us A Message!</h4>
+                    <h1>Contact Us</h1>
+                    <p>
+                        We build smart, reliable software that drives growth and creates meaningful impact. Our
+                        passion for innovation ensures every solution meets the highest standards of quality and performance.
+                    </p>
+
+                    <input type="text" placeholder="Enter Your Name Here" />
+                    <input type="email" placeholder="Enter Your Email Here" />
+
+                    <button className="submit-btn">Submit</button>
+                </div>
+
+                <div className="contact-right">
+                    <img src="./logo.jpeg" alt="MU Softak Solutions Pvt Ltd." />
+                </div>
+            </section>
+
 
         </div>
     );

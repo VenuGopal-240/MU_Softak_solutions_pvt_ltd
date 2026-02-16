@@ -5,9 +5,12 @@
 
 .hero {
     min-height: 60vh;
-    background: linear-gradient(135deg, #0f172a, #1e293b);
+    /* background: linear-gradient(135deg, #0f172a, #1e293b); */
     color: white;
-
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     display: flex;
     flex-direction: column;
     justify-content: center;
