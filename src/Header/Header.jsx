@@ -9,7 +9,6 @@ const Header = () => {
     const [activeLink, setActiveLink] = useState();
 
     const value = useLocation();
-    console.log(value)
 
     const handleClick = (link) => {
         setActiveLink(link);
