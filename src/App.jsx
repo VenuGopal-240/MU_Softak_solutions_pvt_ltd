@@ -7,6 +7,7 @@ import About from "./About/About";
 import Career from "./Career/Career";
 import Contact from "./Contact/Contact";
 import Services from "./Services/Services";
+import ScrollToTop from "./ScrollTop/ScrollTop";
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
     <>
       <div style={{ marginTop: "70px" }}>
         <Router>
+          <ScrollToTop/>
           <Header />
           <Routes>
             <Route path="/" element={<Navigate to="/home" />} />

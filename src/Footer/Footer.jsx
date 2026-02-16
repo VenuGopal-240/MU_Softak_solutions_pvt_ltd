@@ -6,7 +6,6 @@ import LinkedInIcon from "@mui/icons-material/LinkedIn";
 import YouTubeIcon from "@mui/icons-material/YouTube";
 import PhoneIcon from "@mui/icons-material/Phone";
 import EmailIcon from "@mui/icons-material/Email";
-import LocationPinIcon from '@mui/icons-material/LocationPin';
 
 const Footer = () => {
   return (
@@ -21,8 +20,8 @@ const Footer = () => {
             app development, and IT consulting.
           </p>
           <p>
-            <span style={{ color: "#da9e46" }}><h3 style={{marginBottom:"0px"}}> Working Hours:</h3> </span>
-           <h4> Monday – Friday </h4>
+            <span style={{ color: "#da9e46" }}><h3 style={{ marginBottom: "0px" }}> Working Hours:</h3> </span>
+            <h4> Monday – Friday </h4>
             09:00 AM – 06:00 PM
           </p>
         </div>
@@ -52,8 +51,8 @@ const Footer = () => {
         </div>
 
         <div className="footer-column">
-          <h3 style={{textDecoration:"underLine"}}>Contact Us:</h3>
-          <span style={{ color: "#da9e46" }}> <h4>Our Branches</h4></span>
+          <h3 style={{ textDecoration: "underLine" }}>Contact Us:</h3>
+          <span style={{ color: "#da9e46" }}> <h3 style={{ textDecoration: "underLine", marginBottom: "5px" }}>Our Branches</h3></span>
           <p>
             <span style={{ color: "#da9e46" }}>  Madhapur:</span>
             Plot No: 305, swamy Ayyappa Nilayam, Ayyappa Society, Madhapur, Hyderabad <br /><br />
